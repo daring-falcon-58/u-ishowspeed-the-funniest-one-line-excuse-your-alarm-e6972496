@@ -60,7 +60,7 @@ voice, so this entry stays strictly in the clock's voice).
   whom next week is a place on a dial — only an alarm clock can say this.
 - Twist lands in the final word: the excuse flips from failure to
   "technically I'm early," and the logic is airtight in clock terms.
-- Every word earns its place; 72 characters, inside the 51-82 band of our
+- Every word earns its place; 70 characters, inside the 51-82 band of our
   past one-liner wins, well under the 200 cap.
 - Originality: avoids the crowded shapes (dead battery, peaceful sleeper,
   self-snooze, union break, daylight saving) and the human-voice shape of
